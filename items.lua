@@ -189,6 +189,12 @@ return {
         label = 'Dirty Money',
     },
 
+    ['markedbills'] = {
+        label = 'Marked Money',
+        weight = 1000,
+        stack = false,
+    },
+
     ['id_card'] = {
         label = 'Identification Card',
     },
