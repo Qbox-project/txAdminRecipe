@@ -326,6 +326,11 @@ tasks:
     dest: ./resources/[ox]/ox_inventory/data/items.lua
     overwrite: true
 
+  - action: replace_string # lets players replace a phone that they lost at a respawn
+    file: ./resources/[ox]/ox_inventory/data/shops.lua
+    search: "{ name = 'lockpick', price = 10 }"
+    replace: "{ name = 'lockpick', price = 10 },\n\t\t\t{ name = 'phone', price = 850 },\n\t\t\t{ name = 'radio', price = 250 }"
+
   - action: download_github
     dest: ./tmp/qbx_invimages
     ref: main
