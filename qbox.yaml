@@ -448,14 +448,13 @@ tasks:
     overwrite: true
 
   - action: download_github
-    dest: ./tmp/qbox/
+    dest: ./tmp/qbx_invimages
     ref: main
     src: https://github.com/Qbox-project/qbx_invimages
 
-  - action: move_path
-    src: ./tmp/qbox/images
+  - action: copy_path
+    src: ./tmp/qbx_invimages/images
     dest: ./resources/[ox]/ox_inventory/web/images
-    overwrite: true
 
   - action: download_github
     dest: ./resources/[ox]/ox_fuel
