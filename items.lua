@@ -197,18 +197,22 @@ return {
 
     ['id_card'] = {
         label = 'Identification Card',
+        stack = false,
     },
 
     ['driver_license'] = {
         label = 'Drivers License',
+        stack = false,
     },
 
     ['weaponlicense'] = {
         label = 'Weapon License',
+        stack = false,
     },
 
     ['lawyerpass'] = {
         label = 'Lawyer Pass',
+        stack = false,
     },
 
     ['radio'] = {
