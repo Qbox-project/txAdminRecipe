@@ -381,6 +381,10 @@ tasks:
     dest: ./resources/[npwd-apps]
     src: ./tmp/npwd_qbx_mail.zip
 
+  - action: download_github
+    dest: ./resources/[assets]/pillbox
+    ref: main
+    src: https://github.com/Lorenc95/pillbox
 
   # Clean up
   - action: remove_path
