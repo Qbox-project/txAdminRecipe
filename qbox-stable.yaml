@@ -3,7 +3,7 @@ $onesync: on
 name: Qbox Stable
 version: 1.0.0
 author: The Community
-description: Only includes stable, released resources. Recommend for those who want a working server out of the box. However some popular resources may be missing.
+description: Uses the released version of most resources. Recommended for those who want a working server out of the box. However, some popular resources may be missing.
 
 tasks:
   #  Download Base Files
