@@ -233,7 +233,8 @@ return {
         weight = 10000,
         allowArmed = true,
         client = {
-            event = 'mm_radio:client:usejammer'
+            event = 'mm_radio:client:usejammer',
+            image = 'radiojammer.png'
         }
     },
 
@@ -275,6 +276,7 @@ return {
     ['advancedrepairkit'] = {
         label = 'Advanced Repair Kit',
         weight = 4000,
+        client = { image = 'advancedkit.png' },
     },
 
     ['diamond'] = {
@@ -315,6 +317,7 @@ return {
     ['cokebaggy'] = {
         label = 'Bag of Coke',
         weight = 100,
+        client = { image = 'cocaine_baggy.png' },
     },
 
     ['coke_brick'] = {
@@ -330,6 +333,7 @@ return {
     ['xtcbaggy'] = {
         label = 'Bag of Ecstasy',
         weight = 100,
+        client = { image = 'xtc_baggy.png' },
     },
 
     ['meth'] = {
@@ -345,61 +349,73 @@ return {
     ['weed_ak47'] = {
         label = 'AK47 2g',
         weight = 200,
+        client = { image = 'weed_baggy.png' },
     },
 
     ['weed_ak47_seed'] = {
         label = 'AK47 Seed',
         weight = 1,
+        client = { image = 'weed_seed.png' },
     },
 
     ['weed_skunk'] = {
         label = 'Skunk 2g',
         weight = 200,
+        client = { image = 'weed_baggy.png' },
     },
 
     ['weed_skunk_seed'] = {
         label = 'Skunk Seed',
         weight = 1,
+        client = { image = 'weed_seed.png' },
     },
 
     ['weed_amnesia'] = {
         label = 'Amnesia 2g',
         weight = 200,
+        client = { image = 'weed_baggy.png' },
     },
 
     ['weed_amnesia_seed'] = {
         label = 'Amnesia Seed',
         weight = 1,
+        client = { image = 'weed_seed.png' },
     },
 
     ['weed_og-kush'] = {
         label = 'OGKush 2g',
         weight = 200,
+        client = { image = 'weed_baggy.png' },
     },
 
     ['weed_og-kush_seed'] = {
         label = 'OGKush Seed',
         weight = 1,
+        client = { image = 'weed_seed.png' },
     },
 
     ['weed_white-widow'] = {
         label = 'White Widow 2g',
         weight = 200,
+        client = { image = 'weed_baggy.png' },
     },
 
     ['weed_white-widow_seed'] = {
         label = 'White Widow Seed',
         weight = 1,
+        client = { image = 'weed_seed.png' },
     },
 
     ['weed_purple-haze'] = {
         label = 'Purple Haze 2g',
         weight = 200,
+        client = { image = 'weed_baggy.png' },
     },
 
     ['weed_purple-haze_seed'] = {
         label = 'Purple Haze Seed',
         weight = 1,
+        client = { image = 'weed_seed.png' },
     },
 
     ['weed_brick'] = {
@@ -425,6 +441,7 @@ return {
     ['empty_weed_bag'] = {
         label = 'Empty Weed Bag',
         weight = 0,
+        client = { image = 'weed_baggy_empty.png' },
     },
 
     ['firstaid'] = {
@@ -505,6 +522,7 @@ return {
     ['gatecrack'] = {
         label = 'Gatecrack',
         weight = 1000,
+        client = { image = 'usb_device.png' },
     },
 
     ['cryptostick'] = {
@@ -515,6 +533,7 @@ return {
     ['trojan_usb'] = {
         label = 'Trojan USB',
         weight = 100,
+        client = { image = 'usb_device.png' },
     },
 
     ['toaster'] = {
@@ -555,6 +574,7 @@ return {
     ['diving_fill'] = {
         label = 'Diving Tube',
         weight = 3000,
+        client = { image = 'diving_tube.png' },
     },
 
     ['antipatharia_coral'] = {
@@ -620,6 +640,7 @@ return {
     ['walking_stick'] = {
         label = 'Walking Stick',
         weight = 1000,
+        client = { image = 'walkstick.png' },
     },
 
     ['lighter'] = {
@@ -640,11 +661,13 @@ return {
     ['empty_evidence_bag'] = {
         label = 'Empty Evidence Bag',
         weight = 200,
+        client = { image = 'evidence.png' },
     },
 
     ['filled_evidence_bag'] = {
         label = 'Filled Evidence Bag',
         weight = 200,
+        client = { image = 'evidence.png' },
     },
 
     ['harness'] = {
