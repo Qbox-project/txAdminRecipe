@@ -136,6 +136,10 @@ tasks:
     src: ./tmp/qbx_core.zip
   - action: query_database
     file: ./resources/[qbx]/qbx_core/qbx_core.sql
+  - action: replace_string # the apartment choice for new characters needs qbx_properties
+    file: ./resources/[qbx]/qbx_core/config/client.lua
+    search: startingApartment = true
+    replace: startingApartment = false
 
   - action: download_file
     path: ./tmp/qbx_vehicles.zip
