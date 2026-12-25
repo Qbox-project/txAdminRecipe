@@ -376,7 +376,7 @@ return {
     },
 
     ['weed_white-widow'] = {
-        label = 'OGKush 2g',
+        label = 'White Widow 2g',
         weight = 200,
     },
 
