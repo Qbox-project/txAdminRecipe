@@ -261,6 +261,16 @@ tasks:
     ref: main
     src: https://github.com/qbox-project/qbx_seatbelt
 
+  - action: download_github
+    dest: ./resources/[qbx]/qbx_ambulancejob
+    ref: main
+    src: https://github.com/qbox-project/qbx_ambulancejob
+
+  - action: download_github
+    dest: ./resources/[qbx]/qbx_medical
+    ref: main
+    src: https://github.com/qbox-project/qbx_medical
+
   - action: download_file
     path: ./tmp/qbx_spawn.zip
     url: https://github.com/qbox-project/qbx_spawn/releases/latest/download/qbx_spawn.zip
@@ -364,6 +374,11 @@ tasks:
   - action: unzip
     dest: ./resources/[npwd-apps]
     src: ./tmp/npwd_qbx_mail.zip
+
+  - action: download_github
+    dest: ./resources/[assets]/pillbox
+    ref: main
+    src: https://github.com/Lorenc95/pillbox
 
   # Clean up
   - action: remove_path
