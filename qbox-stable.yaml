@@ -256,6 +256,11 @@ tasks:
     dest: ./resources/[qbx]
     src: ./tmp/qbx_hud.zip
 
+  - action: download_github
+    dest: ./resources/[qbx]/qbx_seatbelt
+    ref: main
+    src: https://github.com/qbox-project/qbx_seatbelt
+
   - action: download_file
     path: ./tmp/qbx_spawn.zip
     url: https://github.com/qbox-project/qbx_spawn/releases/latest/download/qbx_spawn.zip
