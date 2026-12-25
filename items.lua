@@ -195,6 +195,12 @@ return {
         stack = false,
     },
 
+    ['moneybag'] = {
+        label = 'Money Bag',
+        weight = 1000,
+        stack = false,
+    },
+
     ['id_card'] = {
         label = 'Identification Card',
         stack = false,
@@ -538,6 +544,11 @@ return {
 
     ['toaster'] = {
         label = 'Toaster',
+        weight = 5000,
+    },
+
+    ['microwave'] = {
+        label = 'Microwave',
         weight = 5000,
     },
 
