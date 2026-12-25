@@ -274,6 +274,11 @@ tasks:
     ref: main
     src: https://github.com/qbox-project/qbx_cityhall
 
+  - action: replace_string # none of these jobs is part of this recipe
+    file: ./resources/[qbx]/qbx_cityhall/config/shared.lua
+    search: "            trucker = 'Trucker',\n            taxi = 'Taxi',\n            tow = 'Tow Truck',\n            reporter = 'News Reporter',\n            garbage = 'Garbage Collector',\n            bus = 'Bus Driver',\n"
+    replace: ""
+
   - action: download_file
     path: ./tmp/qbx_spawn.zip
     url: https://github.com/qbox-project/qbx_spawn/releases/latest/download/qbx_spawn.zip
