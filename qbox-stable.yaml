@@ -222,6 +222,13 @@ tasks:
     src: ./tmp/qbx_garages.zip
 
   - action: download_file
+    path: ./tmp/qbx_vehiclekeys.zip
+    url: https://github.com/qbox-project/qbx_vehiclekeys/releases/latest/download/qbx_vehiclekeys.zip
+  - action: unzip
+    dest: ./resources/[qbx]
+    src: ./tmp/qbx_vehiclekeys.zip
+
+  - action: download_file
     path: ./tmp/qbx_smallresources.zip
     url: https://github.com/qbox-project/qbx_smallresources/releases/latest/download/qbx_smallresources.zip
   - action: unzip
