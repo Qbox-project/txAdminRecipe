@@ -208,6 +208,9 @@ return {
     ['weaponlicense'] = {
         label = 'Weapon License',
         stack = false,
+        client = {
+            image = 'nui://qbx_idcard/web/images/weaponlicense.png',
+        },
     },
 
     ['lawyerpass'] = {
