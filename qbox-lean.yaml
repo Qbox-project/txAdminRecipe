@@ -163,6 +163,13 @@ tasks:
     ref: main
     src: https://github.com/qbox-project/qbx_scoreboard
 
+  - action: write_file # none of the listed robberies is part of this recipe
+    file: ./resources/[qbx]/qbx_scoreboard/config/server.lua
+    data: |
+      return {
+          illegalActions = {}
+      }
+
   - action: download_file
     path: ./tmp/qbx_adminmenu.zip
     url: https://github.com/qbox-project/qbx_adminmenu/releases/latest/download/qbx_adminmenu.zip
