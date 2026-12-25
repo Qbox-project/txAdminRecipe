@@ -121,11 +121,11 @@ tasks:
     src: https://github.com/AvarianKnight/pma-voice
 
   - action: download_file
-    path: ./tmp/qbx_radio.zip
-    url: https://github.com/qbox-project/qbx_radio/releases/latest/download/qbx_radio.zip
+    path: ./tmp/mm_radio.zip
+    url: https://github.com/qbox-project/mm_radio/releases/latest/download/mm_radio.zip
   - action: unzip
-    dest: ./resources/[qbx]
-    src: ./tmp/qbx_radio.zip
+    dest: ./resources/[voice]
+    src: ./tmp/mm_radio.zip
 
   # Downloading Qbox resources
   - action: download_file
